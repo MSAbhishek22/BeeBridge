@@ -247,6 +247,13 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:34px 22px 44px;t
 #hero3d{width:100%;height:340px;display:block;border-radius:18px;background:radial-gradient(circle at 50% 35%,#2a1c08,#171208 70%)}
 .hero3d-cap{color:var(--soft);font-size:16px;margin:12px auto 6px;max-width:640px}
 .scroll-cue{display:inline-block;margin-top:8px;color:var(--gold);font-weight:700;text-decoration:none}
+
+/* winner pass: walk plates */
+.plate{margin:30px 0}
+.plate img{width:100%;display:block;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.plate figcaption{max-width:780px;margin:14px auto 0;color:var(--soft);font-size:17.5px;text-align:center}
+.plate figcaption b{color:var(--ink)}
+.plate .pnum{font-family:var(--display);font-weight:900;color:var(--gold);margin-right:8px}
 </style>
 </head>
 <body>
@@ -259,7 +266,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:34px 22px 44px;t
   <a class="brand" href="#top"><span class="bee">🐝</span> BeeBridge</a>
   <div class="navlinks">
     <a href="#fade">The problem</a><a href="#demo">Live demo</a><a href="#lab">Try it yourself</a><a href="#devices">Devices</a>
-    <a href="#features">Features</a><a href="#judges">For judges</a>
+    <a href="#features">Features</a><a href="#judges">For judges</a><a href="#walk">The walk</a><a href="#limits">Honest limits</a>
     <div class="themes" role="group" aria-label="Colour theme">
       <button data-settheme="honey" aria-pressed="true">🌙 Honey</button>
       <button data-settheme="paper" aria-pressed="false">☀️ Paper</button>
@@ -555,7 +562,84 @@ pytest                                       # 27 tests</pre>
     <p><button class="askbtn" id="copyBtn">🔗 Copy this live demo link</button></p>
   </section>
 
-  <!-- ============ FAQ ============ -->
+  <!-- ============ THE WALK (winner pass) ============ -->
+<section id="walk" class="reveal">
+  <p class="kicker">One conversation, walked</p>
+  <h2>From spoken words to a package at the door.</h2>
+  <p class="lede">Every screenshot below is the page above, driven once, in order, with its own
+  pre-filled conversation left untouched. One case, end to end — the same loop you can run
+  yourself in the Memory Lab, with nothing staged and nothing tidied away.</p>
+
+  <figure class="plate">
+    <img src="walk/01-conversation.jpg" alt="The Memory Lab as it opens, with the shipped conversation about Dr. Rao and vitamin B12 in the box">
+    <figcaption><span class="pnum">1</span><b>The words, as spoken.</b> The Lab opens with a doctor's instructions carrying a dose, a date and a favour inside six sentences. This is the text the page ships with — nothing was typed in for the screenshot.</figcaption>
+  </figure>
+
+  <figure class="plate">
+    <img src="walk/02-remembered.jpg" alt="Seven memory cards filed by the Lab: two facts, a medication, two appointment cards, a delivery and a call">
+    <figcaption><span class="pnum">2</span><b>Six sentences in, seven memories out.</b> Each one is filed under a kind — medication, appointment, delivery, call. One card is just “Dr.”: the splitter breaks on the full stop. It is pictured, not hidden — the honest limits below name it.</figcaption>
+  </figure>
+
+  <figure class="plate">
+    <img src="walk/03-ask-appointment.jpg" alt="The demo chat answering when the appointment is: Monday at 9am, and bring the previous reports">
+    <figcaption><span class="pnum">3</span><b>Asked, and answered from the memory.</b> “When is my appointment?” returns Monday at 9am <i>and</i> the reports to bring — two separate memory cards, joined into one answer. Not searched. Remembered.</figcaption>
+  </figure>
+
+  <figure class="plate">
+    <img src="walk/04-ask-medication.jpg" alt="The demo chat answering the medication question with the exact B12 sentence from the conversation">
+    <figcaption><span class="pnum">4</span><b>The dose, word for word.</b> “Please take B12 1000mcg every morning after breakfast” — the sentence as it was said, kept exactly. A paraphrase of a dose is a risk; BeeBridge does not paraphrase doses.</figcaption>
+  </figure>
+
+  <figure class="plate">
+    <img src="walk/05-ring-delivered.jpg" alt="The chat announcing the Ring delivery: the package has arrived, and the expected delivery completes itself">
+    <figcaption><span class="pnum">5</span><b>The door closes the loop.</b> One press of the Ring button and Alexa announces the package the same conversation was expecting — and the delivery memory completes itself. Spoken, remembered, asked, delivered.</figcaption>
+  </figure>
+
+  <h3 style="font-size:26px;margin:38px 0 6px">The judge's path — five minutes, no sign-in</h3>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div><h3>Start at the top</h3><p>Read the promise, press “Hear it remember”, and ask the chat one of its questions. No account, no install, nothing to set up.</p></div></div>
+    <div class="step"><div class="num">2</div><div><h3>Feel the problem</h3><p>Drag the slider in “The problem” and watch the sticky note blur. That blur is the whole reason this product exists.</p></div></div>
+    <div class="step"><div class="num">3</div><div><h3>Run the loop yourself</h3><p>In the Memory Lab, press “Remember this conversation” with the text untouched, then use the three Ask chips. That loop — hear, file, answer — is the product.</p></div></div>
+    <div class="step"><div class="num">4</div><div><h3>Change one word</h3><p>Make the appointment Tuesday, or the dose 500mcg, and ask again. The answers follow your words, not ours — that is the difference between a memory and a script.</p></div></div>
+    <div class="step"><div class="num">5</div><div><h3>Then read the small print</h3><p>“Results, counted” and “Honest limits” are directly below. After that, the repository: the Python core, the MCP server and all 27 tests are public.</p></div></div>
+  </div>
+</section>
+
+<!-- ============ RESULTS (winner pass) ============ -->
+<section id="results" class="reveal">
+  <p class="kicker">Results, counted</p>
+  <h2>What the shipped software does, counted.</h2>
+  <p class="lede">No percentages without a denominator. Every number here was counted from the
+  shipped code and data during this page's evidence pass, by the method named next to it —
+  including the two counts that do not flatter the demo.</p>
+  <div class="tablewrap"><table>
+    <tr><th>What was counted</th><th class="bb">The count</th><th>How it was counted</th></tr>
+    <tr><td><b>Python test suite</b></td><td><b>27 of 27 pass</b></td><td>The repository's own pytest suite, run on this build before and after this page pass. Same count both times.</td></tr>
+    <tr><td><b>Bundled sample conversations</b></td><td><b>4 in → 13 kept</b></td><td>The real extractor run over the shipped samples: 3 facts and 10 to-dos — 2 medication, 1 appointment, 1 delivery, 2 calls, 2 shopping, 2 general.</td></tr>
+    <tr><td><b>The Lab's pre-filled conversation</b></td><td><b>7 cards from 6 sentences</b></td><td>Driven in a browser on this page, exactly as a visitor would. The seventh card is the “Dr.” fragment — see Honest limits.</td></tr>
+    <tr><td><b>The same words, real extractor</b></td><td><b>4 to-dos, 0 facts</b></td><td>The repository's extractor run on the Lab's exact text. It catches different things than the page miniature. Both numbers are printed; neither is hidden.</td></tr>
+    <tr><td><b>Tools for voice assistants</b></td><td><b>5</b></td><td>Counted in the shipped MCP server: ask, today, todos, sync_bee, ring_simulate.</td></tr>
+    <tr><td><b>This page's network calls</b></td><td><b>0</b></td><td>The page's code makes no fetch or XHR call of its own. Its only browser storage is one key — the colour theme you pick above.</td></tr>
+  </table></div>
+</section>
+
+<!-- ============ HONEST LIMITS (winner pass) ============ -->
+<section id="limits" class="reveal">
+  <p class="kicker">Honest limits</p>
+  <h2>Honest limits — what this page is not.</h2>
+  <p class="lede">BeeBridge is a real piece of software with a real repository. This page is its
+  front porch, and a porch should not pretend to be the house.</p>
+  <div class="feats">
+    <div class="feat panelish"><h3>A preview, not the product</h3><p>This page runs on bundled sample conversations. The full software answers from a real Bee wearable through the Python service in the repository. No Bee, Alexa or Ring device is connected to this page.</p></div>
+    <div class="feat panelish"><h3>The Lab is a miniature</h3><p>The page says so itself: a pocket version of the extractor, matching simple patterns. It files “Dr.” as its own card, and it catches a B12 sentence the real extractor misses — while the real extractor catches structure the miniature cannot. Both counts are in Results, counted.</p></div>
+    <div class="feat panelish"><h3>The chat routes by keywords</h3><p>Ask in your own words and a question can land on the wrong memory, or be handed back to the buttons. It matches patterns; it does not understand language the way a person does.</p></div>
+    <div class="feat panelish"><h3>The hive is a picture</h3><p>The 3D cells are fixed geometry. The pulsing “memory nodes” pulse on a timer and do not read the memory store — the hive shows the idea of a memory, not live data from one.</p></div>
+    <div class="feat panelish"><h3>Margaret is fictional</h3><p>She and every conversation on this page are samples written for the demo. No real person's words are stored, shown or sent anywhere here.</p></div>
+    <div class="feat panelish"><h3>Polish is off by default</h3><p>The full software's Bedrock wording polish runs only when its owner configures AWS. With no keys set, answers are the extractor's own words — which is what this page shows you.</p></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
   <section id="faq" class="reveal">
     <p class="kicker">Questions</p>
     <h2>Fair questions, straight answers</h2>
